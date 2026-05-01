@@ -214,6 +214,7 @@ grep, sed, awk, cut
 ---
 
 ### 7. Container Orchestration
+- [KubeStellar Console](https://console.kubestellar.io) - AI-powered dashboard for multi-cluster Kubernetes management
 
 **What You'll Learn:**
 - Kubernetes architecture
